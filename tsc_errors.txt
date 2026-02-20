@@ -1,0 +1,11 @@
+src/components/dashboard/MonthlyChart.tsx(4,18): error TS6133: 'parseISO' is declared but its value is never read.
+src/components/dashboard/WeeklyChart.tsx(32,64): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: Props): XAxis', gave the following error.
+    Object literal may only specify known properties, and 'textTransform' does not exist in type 'SVGProps<SVGTextElement> | ReactElement<SVGElement, string | JSXElementConstructor<any>> | ((props: any) => ReactElement<...>)'.
+  Overload 2 of 2, '(props: Props, context: any): XAxis', gave the following error.
+    Object literal may only specify known properties, and 'textTransform' does not exist in type 'SVGProps<SVGTextElement> | ReactElement<SVGElement, string | JSXElementConstructor<any>> | ((props: any) => ReactElement<...>)'.
+src/components/history/TimeEntryCard.tsx(4,22): error TS6133: 'formatDate' is declared but its value is never read.
+src/contexts/AuthContext.tsx(38,83): error TS6133: 'event' is declared but its value is never read.
+src/lib/supabase.ts(3,33): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/lib/supabase.ts(4,37): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/pages/Dashboard.tsx(9,57): error TS6133: 'formatHoursShort' is declared but its value is never read.
